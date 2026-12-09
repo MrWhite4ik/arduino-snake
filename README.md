@@ -5,6 +5,57 @@ directly from 16 pins, with 2 push buttons for turn-left / turn-right steering.
 
 <p align="center"><img src="docs/snake.gif" alt="Snake running on the 8x8 LED matrix, steered with a push button" width="300"></p>
 
+## Build your own
+
+Fair warning: this design is **not very human friendly**. The pin numbers look random because
+they are. We plugged each matrix leg into whatever UNO socket was closest, skipped two broken
+sockets, and then fixed the order in code instead of moving wires around. It's messy, but it works :D
+
+The good news: you don't need to copy our exact wiring. As long as every row and every column
+reaches *some* free pin, you can sort out the order afterwards by editing two lines of code.
+
+### What you need
+
+- Arduino UNO (a cheap clone is fine) and a USB cable
+- 8x8 red LED matrix (ours is a **1588BS**)
+- 8 × **220 Ω** resistors (red-red-brown). 1 kΩ (brown-black-red) also works, just dimmer.
+- 2 push buttons
+- A breadboard and about 20 jumper wires
+
+### Wiring diagram
+
+<p align="center"><img src="docs/wiring.svg" alt="Wiring diagram: 8 UNO pins go through 220 ohm resistors to the matrix columns, 8 UNO pins go straight to the matrix rows, and two buttons connect A3 and A2 to GND" width="100%"></p>
+
+### Step by step
+
+1. **Find your matrix's + legs and − legs.** A matrix has 16 legs: 8 are the + side (LED anodes) and
+   8 are the − side (cathodes). Look up the datasheet for your exact model, because the leg order differs
+   between models. Ours didn't match the popular 1088AS chart at all. The code treats the + legs as
+   columns. If yours turn out to be rows, just turn the matrix 90°.
+2. **Wire the 8 columns** (the + side) to `A1 D4 A5 D5 D10 A4 D8 D13`, each one through its own
+   220 Ω resistor.
+3. **Wire the 8 rows** (the − side) to `D9 A0 D2 D12 D0 D11 D7 D6` with plain wires, no resistors.
+4. **Wire the buttons.** Use two diagonally opposite legs of each button: one leg to `A3` or `A2`,
+   the other to a `GND` pin on the UNO.
+5. **Check before you light anything up.** Upload `tools/wiring_check`, open the Serial Monitor at
+   115200 baud, and press reset. You want `LED crossings found: 64 / 64` and `Unexpected connections: 0`.
+   If you get `0 / 64` and `64` unexpected, your + and − sides are swapped.
+6. **Upload `snake/snake.ino`** and press a button to play.
+
+If the picture comes out mirrored, upside down or scrambled, don't rewire anything. Change the order of
+the pins in `COL_PIN` and `ROW_PIN` near the top of `snake.ino` until it looks right.
+`tools/line_order` draws a staircase that makes this easy to see.
+
+Don't change `MAX_ON = 3`. With 220 Ω resistors, lighting a whole row at once would pull more current
+than an UNO pin can safely give. The code lights at most 3 dots per row at a time, faster than your eye can see.
+
+### How to play
+
+- Press any button to start.
+- Each press turns the snake to **its own** left or right (two quick presses make a U-turn).
+- Eat the blinking dot to grow and speed up.
+- After a crash, your score shows as dots (one per food). Press a button to play again.
+
 ## Wiring (measured on this build, not from a datasheet)
 
 The 1588BS pinout is **not** the common 1088AS one, and the matrix pins reach the UNO in a
