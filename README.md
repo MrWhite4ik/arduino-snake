@@ -26,9 +26,24 @@ reaches *some* free pin, you can sort out the order afterwards by editing two li
 
 <p align="center"><img src="docs/wiring.svg" alt="Wiring diagram: 8 UNO pins go through 220 ohm resistors to the matrix columns, 8 UNO pins go straight to the matrix rows, and two buttons connect A3 and A2 to GND" width="100%"></p>
 
+### Matrix legs (if you have a 1588BS too)
+
+Here's exactly which leg of our matrix goes to which UNO pin. 8 legs sit in the breadboard and the other 8 hang off
+the edge with female jumper wires clipped straight onto them.
+
+<p align="center"><img src="docs/matrix-legs.svg" alt="Top view of the 1588BS matrix: legs 1 to 8 sit in breadboard row A, columns 5 to 12, and go to D13, D12, D11, D10, D9, D8, D7 and D6. Legs 9 to 16 on the opposite edge have clip-on wires to D5, D4, A0, D2, A1, D0, A5 and A4. Legs 1, 4, 6, 9, 10, 13, 15 and 16 go through 220 ohm resistors" width="100%"></p>
+
+| Legs | UNO pin, in leg order |
+|---|---|
+| 1–8 | D13, D12, D11, D10, D9, D8, D7, D6 |
+| 9–16 | D5, D4, A0, D2, A1, D0, A5, A4 |
+
+We simply went down the UNO header in order. A0 and A1 stand in for D3 and D1 (dead on our board), and A5 and A4
+cover the last two legs. Same 1588BS? Copy this and you've done steps 1–3 below.
+
 ### Step by step
 
-1. **Find your matrix's + legs and − legs.** A matrix has 16 legs: 8 are the + side (LED anodes) and
+1. **Find your matrix's + legs and − legs** (skip this if you copied the 1588BS leg map above). A matrix has 16 legs: 8 are the + side (LED anodes) and
    8 are the − side (cathodes). Look up the datasheet for your exact model, because the leg order differs
    between models. Ours didn't match the popular 1088AS chart at all. The code treats the + legs as
    columns. If yours turn out to be rows, just turn the matrix 90°.
