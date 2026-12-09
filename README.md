@@ -3,6 +3,8 @@
 Snake on an Arduino UNO clone (CH340 USB, COM3) driving a bare **1588BS** 8x8 LED matrix
 directly from 16 pins, with 2 push buttons for turn-left / turn-right steering.
 
+<p align="center"><img src="docs/snake.gif" alt="Snake running on the 8x8 LED matrix, steered with a push button" width="300"></p>
+
 ## Wiring (measured on this build, not from a datasheet)
 
 The 1588BS pinout is **not** the common 1088AS one, and the matrix pins reach the UNO in a
