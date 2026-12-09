@@ -1,0 +1,789 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1090" width="1480" height="1090" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<rect width="1480" height="1090" fill="#fbfaf7"/>
+<text x="30" y="44" font-size="24" fill="#212529" text-anchor="start" font-weight="bold">Clean v2 layout: same parts, same pins, no code changes</text>
+<text x="30" y="68" font-size="14" fill="#555" text-anchor="start" font-weight="normal">Top view, not to scale. Every UNO wire drops straight down in header order; the analog and button wires travel as one bundle.</text>
+<rect x="90" y="345" width="872" height="402" rx="8" fill="#f1f3f5" stroke="#ced4da"/>
+<rect x="90" y="518" width="872" height="28" fill="#e9ecef"/>
+<line x1="108" y1="354" x2="944" y2="354" stroke="#3b5bdb" stroke-width="1.2" stroke-linecap="round" />
+<text x="100" y="366" font-size="13" fill="#3b5bdb" text-anchor="middle" font-weight="bold">−</text>
+<rect x="117.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="145.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="173.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="201.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="229.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="257.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="285.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="313.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="341.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="369.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="397.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="425.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="453.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="481.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="509.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="537.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="565.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="593.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="621.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="649.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="677.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="705.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="733.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="761.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="789.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="817.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="845.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="873.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="901.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<rect x="929.5" y="359.5" width="5" height="5" fill="#ced4da"/>
+<line x1="108" y1="386" x2="944" y2="386" stroke="#e03131" stroke-width="1.2" stroke-linecap="round" />
+<text x="100" y="382" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">+</text>
+<rect x="117.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="145.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="173.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="201.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="229.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="257.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="285.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="313.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="341.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="369.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="397.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="425.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="453.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="481.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="509.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="537.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="565.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="593.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="621.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="649.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="677.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="705.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="733.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="761.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="789.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="817.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="845.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="873.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="901.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<rect x="929.5" y="375.5" width="5" height="5" fill="#ced4da"/>
+<line x1="108" y1="682" x2="944" y2="682" stroke="#3b5bdb" stroke-width="1.2" stroke-linecap="round" />
+<text x="100" y="694" font-size="13" fill="#3b5bdb" text-anchor="middle" font-weight="bold">−</text>
+<rect x="117.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="145.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="173.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="201.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="229.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="257.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="285.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="313.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="341.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="369.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="397.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="425.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="453.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="481.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="509.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="537.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="565.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="593.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="621.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="649.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="677.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="705.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="733.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="761.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="789.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="817.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="845.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="873.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="901.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<rect x="929.5" y="687.5" width="5" height="5" fill="#ced4da"/>
+<line x1="108" y1="714" x2="944" y2="714" stroke="#e03131" stroke-width="1.2" stroke-linecap="round" />
+<text x="100" y="710" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">+</text>
+<rect x="117.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="145.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="173.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="201.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="229.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="257.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="285.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="313.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="341.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="369.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="397.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="425.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="453.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="481.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="509.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="537.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="565.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="593.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="621.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="649.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="677.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="705.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="733.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="761.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="789.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="817.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="845.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="873.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="901.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<rect x="929.5" y="703.5" width="5" height="5" fill="#ced4da"/>
+<text x="100" y="414" font-size="11" fill="#868e96" text-anchor="middle" font-weight="normal">A</text>
+<rect x="117.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="145.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="173.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="201.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="229.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="257.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="285.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="313.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="341.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="369.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="397.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="425.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="453.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="481.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="509.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="537.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="565.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="593.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="621.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="649.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="677.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="705.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="733.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="761.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="789.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="817.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="845.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="873.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="901.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="929.5" y="407.5" width="5" height="5" fill="#adb5bd"/>
+<text x="100" y="438" font-size="11" fill="#868e96" text-anchor="middle" font-weight="normal">B</text>
+<rect x="117.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="145.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="173.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="201.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="229.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="257.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="285.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="313.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="341.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="369.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="397.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="425.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="453.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="481.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="509.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="537.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="565.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="593.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="621.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="649.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="677.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="705.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="733.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="761.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="789.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="817.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="845.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="873.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="901.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="929.5" y="431.5" width="5" height="5" fill="#adb5bd"/>
+<text x="100" y="462" font-size="11" fill="#868e96" text-anchor="middle" font-weight="normal">C</text>
+<rect x="117.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="145.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="173.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="201.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="229.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="257.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="285.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="313.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="341.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="369.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="397.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="425.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="453.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="481.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="509.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="537.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="565.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="593.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="621.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="649.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="677.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="705.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="733.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="761.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="789.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="817.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="845.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="873.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="901.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="929.5" y="455.5" width="5" height="5" fill="#adb5bd"/>
+<text x="100" y="486" font-size="11" fill="#868e96" text-anchor="middle" font-weight="normal">D</text>
+<rect x="117.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="145.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="173.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="201.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="229.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="257.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="285.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="313.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="341.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="369.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="397.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="425.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="453.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="481.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="509.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="537.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="565.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="593.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="621.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="649.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="677.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="705.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="733.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="761.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="789.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="817.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="845.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="873.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="901.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="929.5" y="479.5" width="5" height="5" fill="#adb5bd"/>
+<text x="100" y="510" font-size="11" fill="#868e96" text-anchor="middle" font-weight="normal">E</text>
+<rect x="117.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="145.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="173.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="201.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="229.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="257.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="285.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="313.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="341.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="369.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="397.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="425.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="453.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="481.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="509.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="537.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="565.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="593.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="621.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="649.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="677.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="705.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="733.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="761.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="789.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="817.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="845.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="873.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="901.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="929.5" y="503.5" width="5" height="5" fill="#adb5bd"/>
+<text x="100" y="562" font-size="11" fill="#868e96" text-anchor="middle" font-weight="normal">F</text>
+<rect x="117.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="145.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="173.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="201.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="229.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="257.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="285.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="313.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="341.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="369.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="397.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="425.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="453.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="481.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="509.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="537.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="565.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="593.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="621.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="649.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="677.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="705.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="733.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="761.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="789.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="817.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="845.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="873.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="901.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="929.5" y="555.5" width="5" height="5" fill="#adb5bd"/>
+<text x="100" y="586" font-size="11" fill="#868e96" text-anchor="middle" font-weight="normal">G</text>
+<rect x="117.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="145.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="173.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="201.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="229.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="257.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="285.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="313.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="341.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="369.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="397.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="425.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="453.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="481.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="509.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="537.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="565.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="593.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="621.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="649.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="677.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="705.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="733.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="761.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="789.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="817.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="845.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="873.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="901.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="929.5" y="579.5" width="5" height="5" fill="#adb5bd"/>
+<text x="100" y="610" font-size="11" fill="#868e96" text-anchor="middle" font-weight="normal">H</text>
+<rect x="117.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="145.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="173.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="201.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="229.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="257.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="285.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="313.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="341.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="369.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="397.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="425.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="453.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="481.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="509.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="537.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="565.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="593.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="621.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="649.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="677.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="705.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="733.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="761.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="789.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="817.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="845.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="873.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="901.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="929.5" y="603.5" width="5" height="5" fill="#adb5bd"/>
+<text x="100" y="634" font-size="11" fill="#868e96" text-anchor="middle" font-weight="normal">I</text>
+<rect x="117.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="145.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="173.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="201.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="229.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="257.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="285.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="313.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="341.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="369.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="397.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="425.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="453.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="481.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="509.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="537.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="565.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="593.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="621.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="649.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="677.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="705.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="733.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="761.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="789.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="817.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="845.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="873.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="901.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="929.5" y="627.5" width="5" height="5" fill="#adb5bd"/>
+<text x="100" y="658" font-size="11" fill="#868e96" text-anchor="middle" font-weight="normal">J</text>
+<rect x="117.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="145.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="173.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="201.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="229.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="257.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="285.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="313.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="341.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="369.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="397.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="425.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="453.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="481.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="509.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="537.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="565.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="593.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="621.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="649.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="677.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="705.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="733.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="761.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="789.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="817.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="845.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="873.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="901.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="929.5" y="651.5" width="5" height="5" fill="#adb5bd"/>
+<rect x="214" y="196" width="232" height="146" rx="6" fill="#1a1b1e"/>
+<circle cx="232" cy="214" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="260" cy="214" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="288" cy="214" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="316" cy="214" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="344" cy="214" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="372" cy="214" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="400" cy="214" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="428" cy="214" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="232" cy="241" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="260" cy="241" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="288" cy="241" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="316" cy="241" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="344" cy="241" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="372" cy="241" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="400" cy="241" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="428" cy="241" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="232" cy="268" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="260" cy="268" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="288" cy="268" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="316" cy="268" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="344" cy="268" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="372" cy="268" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="400" cy="268" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="428" cy="268" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="232" cy="295" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="260" cy="295" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="288" cy="295" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="316" cy="295" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="344" cy="295" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="372" cy="295" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="400" cy="295" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="428" cy="295" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="232" cy="322" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="260" cy="322" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="288" cy="322" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="316" cy="322" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="344" cy="322" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="372" cy="322" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="400" cy="322" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<circle cx="428" cy="322" r="9" fill="#3b1a1a" stroke="#5c2626"/>
+<text x="330.0" y="190" font-size="1" fill="#212529" text-anchor="start" font-weight="normal"></text>
+<line x1="232" y1="342" x2="232" y2="410" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<circle cx="232" cy="410" r="4.5" fill="#495057"/>
+<line x1="260" y1="342" x2="260" y2="410" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<circle cx="260" cy="410" r="4.5" fill="#495057"/>
+<line x1="288" y1="342" x2="288" y2="410" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<circle cx="288" cy="410" r="4.5" fill="#495057"/>
+<line x1="316" y1="342" x2="316" y2="410" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<circle cx="316" cy="410" r="4.5" fill="#495057"/>
+<line x1="344" y1="342" x2="344" y2="410" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<circle cx="344" cy="410" r="4.5" fill="#495057"/>
+<line x1="372" y1="342" x2="372" y2="410" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<circle cx="372" cy="410" r="4.5" fill="#495057"/>
+<line x1="400" y1="342" x2="400" y2="410" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<circle cx="400" cy="410" r="4.5" fill="#495057"/>
+<line x1="428" y1="342" x2="428" y2="410" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<circle cx="428" cy="410" r="4.5" fill="#495057"/>
+<text x="206" y="400" font-size="11" fill="#495057" text-anchor="end" font-weight="bold">legs 1–8</text>
+<line x1="428" y1="196" x2="428" y2="184" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<rect x="422" y="160" width="12" height="24" rx="2" fill="#111"/>
+<path d="M428 160 L428 150 L456 150 L456 458" fill="none" stroke="#e03131" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="456" cy="458" r="4.5" fill="#e03131"/>
+<line x1="400" y1="196" x2="400" y2="184" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<rect x="394" y="160" width="12" height="24" rx="2" fill="#111"/>
+<path d="M400 160 L400 142 L484 142 L484 458" fill="none" stroke="#e03131" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="484" cy="458" r="4.5" fill="#e03131"/>
+<line x1="372" y1="196" x2="372" y2="184" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<rect x="366" y="160" width="12" height="24" rx="2" fill="#111"/>
+<path d="M372 160 L372 134 L512 134 L512 458" fill="none" stroke="#3b5bdb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="512" cy="458" r="4.5" fill="#3b5bdb"/>
+<line x1="344" y1="196" x2="344" y2="184" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<rect x="338" y="160" width="12" height="24" rx="2" fill="#111"/>
+<path d="M344 160 L344 126 L540 126 L540 458" fill="none" stroke="#3b5bdb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="540" cy="458" r="4.5" fill="#3b5bdb"/>
+<line x1="316" y1="196" x2="316" y2="184" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<rect x="310" y="160" width="12" height="24" rx="2" fill="#111"/>
+<path d="M316 160 L316 118 L568 118 L568 458" fill="none" stroke="#e03131" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="568" cy="458" r="4.5" fill="#e03131"/>
+<line x1="288" y1="196" x2="288" y2="184" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<rect x="282" y="160" width="12" height="24" rx="2" fill="#111"/>
+<path d="M288 160 L288 110 L596 110 L596 458" fill="none" stroke="#3b5bdb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="596" cy="458" r="4.5" fill="#3b5bdb"/>
+<line x1="260" y1="196" x2="260" y2="184" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<rect x="254" y="160" width="12" height="24" rx="2" fill="#111"/>
+<path d="M260 160 L260 102 L624 102 L624 458" fill="none" stroke="#e03131" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="624" cy="458" r="4.5" fill="#e03131"/>
+<line x1="232" y1="196" x2="232" y2="184" stroke="#868e96" stroke-width="3" stroke-linecap="round" />
+<rect x="226" y="160" width="12" height="24" rx="2" fill="#111"/>
+<path d="M232 160 L232 94 L652 94 L652 458" fill="none" stroke="#e03131" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="652" cy="458" r="4.5" fill="#e03131"/>
+<text x="206" y="176" font-size="11" fill="#495057" text-anchor="end" font-weight="bold">legs 16–9 (clip-on wires,</text>
+<text x="206" y="190" font-size="11" fill="#495057" text-anchor="end" font-weight="bold">kept together as a ribbon)</text>
+<line x1="232" y1="506" x2="232" y2="558" stroke="#8a6d3b" stroke-width="2" stroke-linecap="round" />
+<rect x="226" y="518" width="12" height="28" rx="5" fill="#f1dfc0" stroke="#a07d4a"/>
+<rect x="226" y="523" width="12" height="3" fill="#e03131"/>
+<rect x="226" y="530" width="12" height="3" fill="#e03131"/>
+<rect x="226" y="537" width="12" height="3" fill="#8b4513"/>
+<circle cx="232" cy="506" r="3.5" fill="#8a6d3b"/>
+<circle cx="232" cy="558" r="3.5" fill="#8a6d3b"/>
+<circle cx="232" cy="654" r="4" fill="#e03131"/>
+<line x1="232" y1="654" x2="232" y2="830" stroke="#e03131" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="260" cy="506" r="4" fill="#3b5bdb"/>
+<line x1="260" y1="506" x2="260" y2="830" stroke="#3b5bdb" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="288" cy="506" r="4" fill="#3b5bdb"/>
+<line x1="288" y1="506" x2="288" y2="830" stroke="#3b5bdb" stroke-width="2.5" stroke-linecap="round" />
+<line x1="316" y1="506" x2="316" y2="558" stroke="#8a6d3b" stroke-width="2" stroke-linecap="round" />
+<rect x="310" y="518" width="12" height="28" rx="5" fill="#f1dfc0" stroke="#a07d4a"/>
+<rect x="310" y="523" width="12" height="3" fill="#e03131"/>
+<rect x="310" y="530" width="12" height="3" fill="#e03131"/>
+<rect x="310" y="537" width="12" height="3" fill="#8b4513"/>
+<circle cx="316" cy="506" r="3.5" fill="#8a6d3b"/>
+<circle cx="316" cy="558" r="3.5" fill="#8a6d3b"/>
+<circle cx="316" cy="654" r="4" fill="#e03131"/>
+<line x1="316" y1="654" x2="316" y2="830" stroke="#e03131" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="344" cy="506" r="4" fill="#3b5bdb"/>
+<line x1="344" y1="506" x2="344" y2="830" stroke="#3b5bdb" stroke-width="2.5" stroke-linecap="round" />
+<line x1="372" y1="506" x2="372" y2="558" stroke="#8a6d3b" stroke-width="2" stroke-linecap="round" />
+<rect x="366" y="518" width="12" height="28" rx="5" fill="#f1dfc0" stroke="#a07d4a"/>
+<rect x="366" y="523" width="12" height="3" fill="#e03131"/>
+<rect x="366" y="530" width="12" height="3" fill="#e03131"/>
+<rect x="366" y="537" width="12" height="3" fill="#8b4513"/>
+<circle cx="372" cy="506" r="3.5" fill="#8a6d3b"/>
+<circle cx="372" cy="558" r="3.5" fill="#8a6d3b"/>
+<circle cx="372" cy="654" r="4" fill="#e03131"/>
+<line x1="372" y1="654" x2="372" y2="830" stroke="#e03131" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="400" cy="506" r="4" fill="#3b5bdb"/>
+<line x1="400" y1="506" x2="400" y2="830" stroke="#3b5bdb" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="428" cy="506" r="4" fill="#3b5bdb"/>
+<line x1="428" y1="506" x2="428" y2="830" stroke="#3b5bdb" stroke-width="2.5" stroke-linecap="round" />
+<line x1="456" y1="506" x2="456" y2="558" stroke="#8a6d3b" stroke-width="2" stroke-linecap="round" />
+<rect x="450" y="518" width="12" height="28" rx="5" fill="#f1dfc0" stroke="#a07d4a"/>
+<rect x="450" y="523" width="12" height="3" fill="#e03131"/>
+<rect x="450" y="530" width="12" height="3" fill="#e03131"/>
+<rect x="450" y="537" width="12" height="3" fill="#8b4513"/>
+<circle cx="456" cy="506" r="3.5" fill="#8a6d3b"/>
+<circle cx="456" cy="558" r="3.5" fill="#8a6d3b"/>
+<circle cx="456" cy="654" r="4" fill="#e03131"/>
+<line x1="456" y1="654" x2="456" y2="830" stroke="#e03131" stroke-width="2.5" stroke-linecap="round" />
+<line x1="484" y1="506" x2="484" y2="558" stroke="#8a6d3b" stroke-width="2" stroke-linecap="round" />
+<rect x="478" y="518" width="12" height="28" rx="5" fill="#f1dfc0" stroke="#a07d4a"/>
+<rect x="478" y="523" width="12" height="3" fill="#e03131"/>
+<rect x="478" y="530" width="12" height="3" fill="#e03131"/>
+<rect x="478" y="537" width="12" height="3" fill="#8b4513"/>
+<circle cx="484" cy="506" r="3.5" fill="#8a6d3b"/>
+<circle cx="484" cy="558" r="3.5" fill="#8a6d3b"/>
+<circle cx="484" cy="654" r="4" fill="#e03131"/>
+<line x1="484" y1="654" x2="484" y2="830" stroke="#e03131" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="512" cy="506" r="4" fill="#3b5bdb"/>
+<circle cx="540" cy="506" r="4" fill="#3b5bdb"/>
+<line x1="540" y1="506" x2="540" y2="830" stroke="#3b5bdb" stroke-width="2.5" stroke-linecap="round" />
+<line x1="568" y1="506" x2="568" y2="558" stroke="#8a6d3b" stroke-width="2" stroke-linecap="round" />
+<rect x="562" y="518" width="12" height="28" rx="5" fill="#f1dfc0" stroke="#a07d4a"/>
+<rect x="562" y="523" width="12" height="3" fill="#e03131"/>
+<rect x="562" y="530" width="12" height="3" fill="#e03131"/>
+<rect x="562" y="537" width="12" height="3" fill="#8b4513"/>
+<circle cx="568" cy="506" r="3.5" fill="#8a6d3b"/>
+<circle cx="568" cy="558" r="3.5" fill="#8a6d3b"/>
+<circle cx="568" cy="654" r="4" fill="#e03131"/>
+<circle cx="596" cy="506" r="4" fill="#3b5bdb"/>
+<line x1="596" y1="506" x2="596" y2="830" stroke="#3b5bdb" stroke-width="2.5" stroke-linecap="round" />
+<line x1="624" y1="506" x2="624" y2="558" stroke="#8a6d3b" stroke-width="2" stroke-linecap="round" />
+<rect x="618" y="518" width="12" height="28" rx="5" fill="#f1dfc0" stroke="#a07d4a"/>
+<rect x="618" y="523" width="12" height="3" fill="#e03131"/>
+<rect x="618" y="530" width="12" height="3" fill="#e03131"/>
+<rect x="618" y="537" width="12" height="3" fill="#8b4513"/>
+<circle cx="624" cy="506" r="3.5" fill="#8a6d3b"/>
+<circle cx="624" cy="558" r="3.5" fill="#8a6d3b"/>
+<circle cx="624" cy="654" r="4" fill="#e03131"/>
+<line x1="652" y1="506" x2="652" y2="558" stroke="#8a6d3b" stroke-width="2" stroke-linecap="round" />
+<rect x="646" y="518" width="12" height="28" rx="5" fill="#f1dfc0" stroke="#a07d4a"/>
+<rect x="646" y="523" width="12" height="3" fill="#e03131"/>
+<rect x="646" y="530" width="12" height="3" fill="#e03131"/>
+<rect x="646" y="537" width="12" height="3" fill="#8b4513"/>
+<circle cx="652" cy="506" r="3.5" fill="#8a6d3b"/>
+<circle cx="652" cy="558" r="3.5" fill="#8a6d3b"/>
+<circle cx="652" cy="654" r="4" fill="#e03131"/>
+<rect x="726" y="496" width="76" height="72" rx="4" fill="#495057"/>
+<circle cx="764.0" cy="532.0" r="11" fill="#212529" stroke="#868e96"/>
+<circle cx="736" cy="506" r="3" fill="#ced4da"/>
+<circle cx="736" cy="558" r="3" fill="#ced4da"/>
+<circle cx="792" cy="506" r="3" fill="#ced4da"/>
+<circle cx="792" cy="558" r="3" fill="#ced4da"/>
+<circle cx="736" cy="506" r="4" fill="#2f9e44"/>
+<circle cx="792" cy="558" r="4" fill="#212529"/>
+<line x1="792" y1="654" x2="792" y2="690" stroke="#212529" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="792" cy="654" r="4" fill="#212529"/>
+<circle cx="792" cy="690" r="4" fill="#212529"/>
+<circle cx="736" cy="434" r="4" fill="#2f9e44"/>
+<text x="764.0" y="610" font-size="12" fill="#343a40" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">turn left</text>
+<rect x="838" y="496" width="76" height="72" rx="4" fill="#495057"/>
+<circle cx="876.0" cy="532.0" r="11" fill="#212529" stroke="#868e96"/>
+<circle cx="848" cy="506" r="3" fill="#ced4da"/>
+<circle cx="848" cy="558" r="3" fill="#ced4da"/>
+<circle cx="904" cy="506" r="3" fill="#ced4da"/>
+<circle cx="904" cy="558" r="3" fill="#ced4da"/>
+<circle cx="848" cy="506" r="4" fill="#2f9e44"/>
+<circle cx="904" cy="558" r="4" fill="#212529"/>
+<line x1="904" y1="654" x2="904" y2="690" stroke="#212529" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="904" cy="654" r="4" fill="#212529"/>
+<circle cx="904" cy="690" r="4" fill="#212529"/>
+<circle cx="848" cy="434" r="4" fill="#2f9e44"/>
+<text x="876.0" y="610" font-size="12" fill="#343a40" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">turn right</text>
+<line x1="204" y1="690" x2="204" y2="830" stroke="#212529" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="204" cy="690" r="4" fill="#212529"/>
+<path d="M848 434 L836 434 L836 760 L1000 760 L1000 870 L1021 910 L1021 1031 L568 1031 L568 964" fill="none" stroke="#2f9e44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M736 434 L724 434 L724 767 L1007 767 L1007 870 L1014 910 L1014 1024 L596 1024 L596 964" fill="none" stroke="#2f9e44" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M652 654 L652 774 L1014 774 L1014 870 L1007 910 L1007 1017 L624 1017 L624 964" fill="none" stroke="#e03131" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M624 654 L624 781 L1021 781 L1021 870 L1000 910 L1000 1010 L652 1010 L652 964" fill="none" stroke="#e03131" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M568 654 L568 788 L1028 788 L1028 870 L1028 910 L1028 1038 L540 1038 L540 964" fill="none" stroke="#e03131" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M512 506 L512 795 L1035 795 L1035 870 L1035 910 L1035 1045 L512 1045 L512 964" fill="none" stroke="#3b5bdb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="992" y="864" width="52" height="52" rx="6" fill="#495057"/>
+<rect x="988" y="871" width="60" height="6" rx="2" fill="#212529"/>
+<rect x="988" y="901" width="60" height="6" rx="2" fill="#212529"/>
+<text x="1058" y="885" font-size="11" fill="#495057" text-anchor="start" font-weight="normal">bundle,</text>
+<text x="1058" y="900" font-size="11" fill="#495057" text-anchor="start" font-weight="normal">tied</text>
+<text x="120" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">1</text>
+<text x="148" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">2</text>
+<text x="176" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">3</text>
+<text x="204" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">4</text>
+<text x="232" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">5</text>
+<text x="260" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">6</text>
+<text x="288" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">7</text>
+<text x="316" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">8</text>
+<text x="344" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">9</text>
+<text x="372" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">10</text>
+<text x="400" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">11</text>
+<text x="428" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">12</text>
+<text x="456" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">13</text>
+<text x="484" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">14</text>
+<text x="512" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">15</text>
+<text x="540" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">16</text>
+<text x="568" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">17</text>
+<text x="596" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">18</text>
+<text x="624" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">19</text>
+<text x="652" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">20</text>
+<text x="680" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">21</text>
+<text x="708" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">22</text>
+<text x="736" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">23</text>
+<text x="764" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">24</text>
+<text x="792" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">25</text>
+<text x="820" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">26</text>
+<text x="848" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">27</text>
+<text x="876" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">28</text>
+<text x="904" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">29</text>
+<text x="932" y="740" font-size="9.5" fill="#495057" text-anchor="middle" font-weight="bold" stroke="#f1f3f5" stroke-width="4" paint-order="stroke">30</text>
+<rect x="120" y="812" width="588" height="170" rx="12" fill="#1c7ed6" stroke="#1864ab" stroke-width="2"/>
+<rect x="96" y="842" width="40" height="52" rx="4" fill="#ced4da" stroke="#868e96"/>
+<text x="454.0" y="900" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">Arduino UNO</text>
+<text x="454.0" y="922" font-size="12" fill="#e7f5ff" text-anchor="middle" font-weight="normal">taped to the same base as the breadboard</text>
+<rect x="197" y="823" width="14" height="14" rx="2" fill="#212529" stroke="#fff" stroke-width="1.5"/>
+<text x="204" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<rect x="225" y="823" width="14" height="14" rx="2" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+<text x="232" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D13</text>
+<rect x="253" y="823" width="14" height="14" rx="2" fill="#3b5bdb" stroke="#fff" stroke-width="1.5"/>
+<text x="260" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D12</text>
+<rect x="281" y="823" width="14" height="14" rx="2" fill="#3b5bdb" stroke="#fff" stroke-width="1.5"/>
+<text x="288" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D11</text>
+<rect x="309" y="823" width="14" height="14" rx="2" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+<text x="316" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D10</text>
+<rect x="337" y="823" width="14" height="14" rx="2" fill="#3b5bdb" stroke="#fff" stroke-width="1.5"/>
+<text x="344" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D9</text>
+<rect x="365" y="823" width="14" height="14" rx="2" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+<text x="372" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D8</text>
+<rect x="393" y="823" width="14" height="14" rx="2" fill="#3b5bdb" stroke="#fff" stroke-width="1.5"/>
+<text x="400" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D7</text>
+<rect x="421" y="823" width="14" height="14" rx="2" fill="#3b5bdb" stroke="#fff" stroke-width="1.5"/>
+<text x="428" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D6</text>
+<rect x="449" y="823" width="14" height="14" rx="2" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+<text x="456" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D5</text>
+<rect x="477" y="823" width="14" height="14" rx="2" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+<text x="484" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D4</text>
+<rect x="505" y="823" width="14" height="14" rx="2" fill="#adb5bd"/>
+<path d="M508 826 L516 834 M516 826 L508 834" fill="none" stroke="#212529" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D3</text>
+<rect x="533" y="823" width="14" height="14" rx="2" fill="#3b5bdb" stroke="#fff" stroke-width="1.5"/>
+<text x="540" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D2</text>
+<rect x="561" y="823" width="14" height="14" rx="2" fill="#adb5bd"/>
+<path d="M564 826 L572 834 M572 826 L564 834" fill="none" stroke="#212529" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="568" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D1</text>
+<rect x="589" y="823" width="14" height="14" rx="2" fill="#3b5bdb" stroke="#fff" stroke-width="1.5"/>
+<text x="596" y="850" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">D0</text>
+<rect x="505" y="957" width="14" height="14" rx="2" fill="#3b5bdb" stroke="#fff" stroke-width="1.5"/>
+<text x="512" y="952" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">A0</text>
+<rect x="533" y="957" width="14" height="14" rx="2" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+<text x="540" y="952" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">A1</text>
+<rect x="561" y="957" width="14" height="14" rx="2" fill="#2f9e44" stroke="#fff" stroke-width="1.5"/>
+<text x="568" y="952" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">A2</text>
+<rect x="589" y="957" width="14" height="14" rx="2" fill="#2f9e44" stroke="#fff" stroke-width="1.5"/>
+<text x="596" y="952" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">A3</text>
+<rect x="617" y="957" width="14" height="14" rx="2" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+<text x="624" y="952" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">A4</text>
+<rect x="645" y="957" width="14" height="14" rx="2" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+<text x="652" y="952" font-size="9.5" fill="#fff" text-anchor="middle" font-weight="bold">A5</text>
+<text x="1110" y="120" font-size="18" fill="#212529" text-anchor="start" font-weight="bold">Build order</text>
+<circle cx="1120" cy="147" r="10" fill="#f08c00"/>
+<text x="1120" y="151" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="1138" y="152" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">Tape the UNO and the breadboard to one base</text>
+<text x="1138" y="170" font-size="13" fill="#555" text-anchor="start" font-weight="normal">(cardboard is fine). Nothing slides any more.</text>
+<circle cx="1120" cy="195" r="10" fill="#f08c00"/>
+<text x="1120" y="199" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="1138" y="200" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">Matrix legs 1–8 into A5–A12, like now.</text>
+<circle cx="1120" cy="243" r="10" fill="#f08c00"/>
+<text x="1120" y="247" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="1138" y="248" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">Clip-on wires (legs 9–16) into row C,</text>
+<text x="1138" y="266" font-size="13" fill="#555" text-anchor="start" font-weight="normal">columns 13–20, in leg order. Keep the ribbon.</text>
+<circle cx="1120" cy="291" r="10" fill="#f08c00"/>
+<text x="1120" y="295" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="1138" y="296" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">8 resistors flat across the middle gap,</text>
+<text x="1138" y="314" font-size="13" fill="#555" text-anchor="start" font-weight="normal">E → F, in columns 5 8 10 13 14 17 19 20.</text>
+<circle cx="1120" cy="339" r="10" fill="#f08c00"/>
+<text x="1120" y="343" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
+<text x="1138" y="344" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">Digital wires straight down, in header order:</text>
+<text x="1138" y="362" font-size="13" fill="#555" text-anchor="start" font-weight="normal">+ lines from row J, − lines from row E.</text>
+<circle cx="1120" cy="387" r="10" fill="#f08c00"/>
+<text x="1120" y="391" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
+<text x="1138" y="392" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">Buttons across the gap at columns 23–25 and</text>
+<text x="1138" y="410" font-size="13" fill="#555" text-anchor="start" font-weight="normal">27–29. Short black wire from J25 / J29 to the − rail.</text>
+<circle cx="1120" cy="435" r="10" fill="#f08c00"/>
+<text x="1120" y="439" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">7</text>
+<text x="1138" y="440" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">One black wire: − rail → UNO GND next to D13.</text>
+<text x="1138" y="458" font-size="13" fill="#555" text-anchor="start" font-weight="normal">(If that socket is dead, use a GND on the power header.)</text>
+<circle cx="1120" cy="483" r="10" fill="#f08c00"/>
+<text x="1120" y="487" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">8</text>
+<text x="1138" y="488" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">A0 A1 A4 A5 + both button wires go round the</text>
+<text x="1138" y="506" font-size="13" fill="#555" text-anchor="start" font-weight="normal">UNO's side as one bundle. Tie it together.</text>
+<circle cx="1120" cy="531" r="10" fill="#f08c00"/>
+<text x="1120" y="535" font-size="11" fill="#fff" text-anchor="middle" font-weight="bold">9</text>
+<text x="1138" y="536" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">Upload tools/wiring_check → want 64 / 64.</text>
+<text x="1138" y="554" font-size="13" fill="#555" text-anchor="start" font-weight="normal">Then upload snake.ino. No code changes.</text>
+<text x="1110" y="594" font-size="15" fill="#212529" text-anchor="start" font-weight="bold">Wire colours (if you have them)</text>
+<rect x="1110" y="607" width="14" height="14" rx="3" fill="#e03131"/>
+<text x="1132" y="618" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">warm (red / orange / yellow): + lines</text>
+<rect x="1110" y="629" width="14" height="14" rx="3" fill="#3b5bdb"/>
+<text x="1132" y="640" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">cool (blue / green / purple): − lines</text>
+<rect x="1110" y="651" width="14" height="14" rx="3" fill="#212529"/>
+<text x="1132" y="662" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">black: GND</text>
+<rect x="1110" y="673" width="14" height="14" rx="3" fill="#2f9e44"/>
+<text x="1132" y="684" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">one extra colour (e.g. white): buttons</text>
+<text x="1110" y="720" font-size="15" fill="#212529" text-anchor="start" font-weight="bold">Why it's cleaner</text>
+<text x="1110" y="742" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">• Wires are short, straight and in order.</text>
+<text x="1110" y="762" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">• Resistors sit flat, so legs can't touch.</text>
+<text x="1110" y="782" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">• One ground rail instead of two long wires.</text>
+<text x="1110" y="802" font-size="13" fill="#343a40" text-anchor="start" font-weight="normal">• Fixed base: the matrix can't slide.</text>
+</svg>

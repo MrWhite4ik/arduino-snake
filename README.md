@@ -64,6 +64,27 @@ the pins in `COL_PIN` and `ROW_PIN` near the top of `snake.ino` until it looks r
 Don't change `MAX_ON = 3`. With 220 Ω resistors, lighting a whole row at once would pull more current
 than an UNO pin can safely give. The code lights at most 3 dots per row at a time, faster than your eye can see.
 
+### Want tidier wiring? (clean v2 layout)
+
+Our board works, but it's a jungle of wires. Here's a cleaner way to build **the same circuit with the same parts
+and the same pins**, so `snake.ino` needs no changes. We haven't rebuilt ours this way yet. The pins are the
+ones verified above, so only the physical layout is new.
+
+<p align="center"><img src="docs/clean-layout.svg" alt="Clean breadboard layout: matrix legs in columns 5 to 20, eight resistors lying flat across the middle gap, digital wires dropping straight down to the UNO header in order, buttons across the gap at columns 23 to 29, one ground wire to the rail, and the analog and button wires tied into one bundle around the side of the UNO" width="100%"></p>
+
+What makes it cleaner:
+
+- **The clip-on legs (9–16) go into columns 13–20.** All 16 matrix lines then sit in columns 5–20 in the same order
+  as the UNO's digital header, so 12 wires drop straight down to their pin without crossing.
+- **Resistors lie flat across the middle gap** (row E to row F), all in one line. No resistor legs in the air.
+- **One ground wire** goes from the − rail to the UNO, and both buttons connect to that rail.
+- **The 6 wires for the UNO's other edge** (A0, A1, A4, A5 and the two buttons) go around the side as one tied bundle.
+- **Everything is taped to one base** (cardboard is fine), so the matrix can't slide out by one hole. That happened to us twice.
+
+Two things to check on your breadboard: some long boards split the − rail in the middle, and cheap UNO clones can
+have dead sockets (ours has two). If the GND next to D13 doesn't work, use a GND on the power header.
+After wiring, `tools/wiring_check` should say `64 / 64`.
+
 ### How to play
 
 - Press any button to start.
