@@ -33,7 +33,8 @@ or go back to 1 kΩ resistors (brown-black-red).
 The Arduino IDE 2 bundles a CLI:
 
 ```bash
-CLI="/mnt/c/Users/white4ik/AppData/Local/Programs/arduino-ide/resources/app/lib/backend/resources/arduino-cli.exe"
+LOCALAPPDATA_WSL="$(wslpath "$(cmd.exe /c 'echo %LOCALAPPDATA%' 2>/dev/null | tr -d '\r')")"
+CLI="$LOCALAPPDATA_WSL/Programs/arduino-ide/resources/app/lib/backend/resources/arduino-cli.exe"
 # the sketch folder must be on the Windows side (e.g. %TEMP%), then:
 "$CLI" compile --fqbn arduino:avr:uno --upload -p COM3 'C:\path\to\snake'
 ```
